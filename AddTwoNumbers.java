@@ -31,6 +31,7 @@ public class Solution {
             advance = sum / 10;
             sum = sum % 10;
             cur.next = new ListNode(sum);
+            cur = cur.next;
             l1 = l1.next;
             l2 = l2.next;
         }
